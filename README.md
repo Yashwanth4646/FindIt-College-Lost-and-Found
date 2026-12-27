@@ -58,7 +58,7 @@ The platform provides a simple interface for students to post lost or found item
 
 ### 1. Clone the Repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/Yashwanth4646/FindIt-College-Lost-and-Found.git
     cd FindIt
 
 ### 2. Configure the Backend
@@ -89,7 +89,7 @@ Open the local URL displayed by Vite in your browser.
 
 ## API Endpoints
 
-## API Endpoints
+
 
 The backend provides the following REST API endpoints:
 
